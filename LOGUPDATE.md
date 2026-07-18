@@ -1,0 +1,24 @@
+## Frontend Update (Vue) 18/7/2026
+
+- Membuat project frontend menggunakan Vue 3 + Vite.
+- Mengaktifkan Vue Router untuk navigasi halaman.
+- Menambahkan Pinia sebagai state management.
+- Menginstall Bootstrap 5 untuk framework UI.
+- Menginstall Axios sebagai HTTP Client.
+- Membuat struktur folder project agar lebih terorganisir:
+  - views
+  - services
+  - router
+  - stores
+  - layouts
+  - components
+- Menyiapkan routing dasar:
+  - Login
+  - Dashboard Admin
+  - Dashboard User
+  - Dashboard Ketua LPPM
+  - Dashboard Ketua STT
+  - Kelola Akun
+- Membuat konfigurasi Axios (`services/api.js`) dengan interceptor Bearer Token.
+- Membuat Auth Store (`stores/auth.js`) menggunakan Pinia untuk menyimpan token dan data user.
+- Menyiapkan struktur dasar dashboard untuk setiap role.
