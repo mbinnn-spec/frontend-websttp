@@ -1,0 +1,320 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ===========================
+   ROOT
+=========================== */
+
+:root{
+
+    --primary:#2563EB;
+    --primary-dark:#1D4ED8;
+
+    --secondary:#39206E;
+
+    --text:#1E293B;
+
+    --muted:#64748B;
+
+    --background:#F8FAFC;
+
+    --white:#FFFFFF;
+
+    --radius:20px;
+
+    --transition:.3s ease;
+
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:var(--background);
+
+    overflow-x:hidden;
+
+}
+
+/* ===========================
+   LOGIN CARD
+=========================== */
+
+.login-card{
+
+    width:100%;
+
+    max-width:470px;
+
+    padding:45px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.82);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+        0 20px 60px rgba(15,23,42,.12);
+
+    animation:fadeUp .8s ease;
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.card-header-custom{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.card-header-custom h2{
+
+    font-size:32px;
+
+    font-weight:800;
+
+    color:var(--text);
+
+}
+
+.card-header-custom p{
+
+    color:var(--muted);
+
+    margin-top:10px;
+
+}
+
+/* ===========================
+   LABEL
+=========================== */
+
+.form-group label{
+
+    font-weight:600;
+
+    margin-bottom:10px;
+
+    color:var(--text);
+
+    display:block;
+
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+.input-wrapper{
+
+    position:relative;
+
+}
+
+.input-wrapper i:first-child{
+
+    position:absolute;
+
+    top:50%;
+
+    left:18px;
+
+    transform:translateY(-50%);
+
+    color:#94A3B8;
+
+    font-size:18px;
+
+}
+
+.input-wrapper input{
+
+    width:100%;
+
+    height:55px;
+
+    border-radius:16px;
+
+    border:1px solid #E2E8F0;
+
+    padding-left:52px;
+
+    padding-right:52px;
+
+    transition:var(--transition);
+
+    font-size:15px;
+
+    background:#fff;
+
+}
+
+.input-wrapper input:focus{
+
+    outline:none;
+
+    border-color:var(--primary);
+
+    box-shadow:
+        0 0 0 4px rgba(37,99,235,.15);
+
+}
+
+/* ===========================
+   PASSWORD BUTTON
+=========================== */
+
+.toggle-password{
+
+    position:absolute;
+
+    right:8px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    background:transparent;
+
+    color:#64748B;
+
+    transition:var(--transition);
+
+}
+
+.toggle-password:hover{
+
+    color:var(--primary);
+
+}
+
+/* ===========================
+   LOGIN BUTTON
+=========================== */
+
+.btn-login{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    color:white;
+
+    font-weight:700;
+
+    font-size:16px;
+
+    transition:var(--transition);
+
+    box-shadow:
+        0 15px 35px rgba(37,99,235,.25);
+
+}
+
+.btn-login:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 22px 40px rgba(37,99,235,.35);
+
+}
+
+.btn-login:disabled{
+
+    opacity:.8;
+
+    cursor:not-allowed;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:991px){
+
+    .login-card{
+
+        margin-top:30px;
+
+        padding:35px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .login-card{
+
+        padding:28px;
+
+        border-radius:22px;
+
+    }
+
+    .card-header-custom h2{
+
+        font-size:26px;
+
+    }
+
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}

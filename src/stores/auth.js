@@ -6,6 +6,11 @@ export const useAuthStore = defineStore("auth", {
         user: JSON.parse(localStorage.getItem("user")) || null,
     }),
 
+    getters: {
+        isAuthenticated: (state) => !!state.token,
+        userRole: (state) => state.user?.role || null,
+    },
+
     actions: {
         setAuth(token, user) {
             this.token = token;
@@ -15,7 +20,7 @@ export const useAuthStore = defineStore("auth", {
             localStorage.setItem("user", JSON.stringify(user));
         },
 
-        logout() {
+        clearAuth() {
             this.token = null;
             this.user = null;
 
